@@ -1,0 +1,38 @@
+# Ambiente virtual do Python
+.venv/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configurações privadas
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentos e dados financeiros
+*.pdf
+*.csv
+*.xlsx
+*.xls
+
+# Diretórios com dados pessoais
+data/*
+backups/*
+uploads/*
+
+# Permitir arquivos vazios de controle no futuro
+!data/.gitkeep
+!backups/.gitkeep
+!uploads/.gitkeep
+
+# Configurações de editores e sistema
+.vscode/
+.DS_
